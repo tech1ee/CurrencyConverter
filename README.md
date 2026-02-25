@@ -4,6 +4,10 @@ A minimalist Android currency converter built with Jetpack Compose and Clean Arc
 
 Real-time exchange rates powered by [apilayer](https://apilayer.com/marketplace/exchangerates_data-api) API with automatic conversion as you type.
 
+<p align="center">
+  <img src="assets/screenshot.png" width="300" alt="Currency Exchange screenshot" />
+</p>
+
 ## Features
 
 - Real-time currency conversion with debounced input (500ms)
